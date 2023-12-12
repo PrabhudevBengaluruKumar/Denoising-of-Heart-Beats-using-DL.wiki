@@ -1,4 +1,4 @@
-## 05-12-2023 - Meeting..
+## 05-12-2023 - Meeting...
 
 ### discussions: 
 * I showed results of denoising on single noise. That is, one noise (artificial noise) was added to the heart beat sound and then it was denoised.
@@ -9,3 +9,8 @@
 * finding additional metric to evaluate the results
 * do research to find out any way to know how much information is lost due to denoising
 
+12-12-2023 - Meeting...
+
+### discussions:
+
+### to-do lists:
