@@ -9,7 +9,7 @@
 * finding additional metric to evaluate the results
 * do research to find out any way to know how much information is lost due to denoising
 
-12-12-2023 - Meeting...
+## 12-12-2023 - Meeting...
 
 ### discussions:
 
