@@ -12,5 +12,11 @@
 ## 12-12-2023 - Meeting...
 
 ### discussions:
+* I spoke about new metric log spectral distance
+* working on 4th & 5th noise
+
+## 19-12-2023 - Meeting...
+
+### discussions:
 
 ### to-do lists:
